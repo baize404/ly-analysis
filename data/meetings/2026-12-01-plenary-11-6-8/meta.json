@@ -13,7 +13,7 @@
       "speaker": "完整會議",
       "url": "https://ivod.ly.gov.tw/Play/Full/1M/17862",
       "start": "2026-12-01T08:29:59+08:00",
-      "end": "2026-12-01T08:29:59+08:00"
+      "end": "2026-12-01T16:11:00+08:00"
     },
     {
       "id": 172294,
@@ -94,6 +94,70 @@
       "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172303",
       "start": "2026-12-01T11:20:02+08:00",
       "end": "2026-12-01T11:51:06+08:00"
+    },
+    {
+      "id": 172304,
+      "kind": "Clip",
+      "speaker": "王美惠",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172304",
+      "start": "2026-12-01T11:51:35+08:00",
+      "end": "2026-12-01T12:07:50+08:00"
+    },
+    {
+      "id": 172305,
+      "kind": "Clip",
+      "speaker": "王育敏",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172305",
+      "start": "2026-12-01T12:08:08+08:00",
+      "end": "2026-12-01T12:24:14+08:00"
+    },
+    {
+      "id": 172306,
+      "kind": "Clip",
+      "speaker": "羅美玲",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172306",
+      "start": "2026-12-01T12:24:21+08:00",
+      "end": "2026-12-01T12:40:26+08:00"
+    },
+    {
+      "id": 172307,
+      "kind": "Clip",
+      "speaker": "黃仁",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172307",
+      "start": "2026-12-01T14:30:20+08:00",
+      "end": "2026-12-01T14:46:21+08:00"
+    },
+    {
+      "id": 172308,
+      "kind": "Clip",
+      "speaker": "陳永康",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172308",
+      "start": "2026-12-01T14:46:41+08:00",
+      "end": "2026-12-01T15:07:37+08:00"
+    },
+    {
+      "id": 172309,
+      "kind": "Clip",
+      "speaker": "鄭正鈐",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172309",
+      "start": "2026-12-01T15:07:49+08:00",
+      "end": "2026-12-01T15:24:11+08:00"
+    },
+    {
+      "id": 172310,
+      "kind": "Clip",
+      "speaker": "徐巧芯",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172310",
+      "start": "2026-12-01T15:24:34+08:00",
+      "end": "2026-12-01T15:55:12+08:00"
+    },
+    {
+      "id": 172311,
+      "kind": "Clip",
+      "speaker": "陳雪生",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172311",
+      "start": "2026-12-01T15:55:34+08:00",
+      "end": "2026-12-01T16:11:09+08:00"
     }
   ],
   "ppg_url": "https://ppg.ly.gov.tw/ppg/sittings/2026111842/details?meetingDate=115/12/01",
@@ -122,12 +186,12 @@
       "法律編號": []
     }
   ],
-  "checked_at": "2026-12-01T11:57:20+08:00",
-  "source": "ai_clips",
-  "source_rank": 1,
-  "source_label": "AI 語音辨識逐字稿（委員發言片段，未經人工校對）",
+  "checked_at": "2026-12-02T05:56:03+08:00",
+  "source": "ai_full",
+  "source_rank": 2,
+  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
   "source_extra": {},
-  "transcript_sha256": "47e58f4caeb2b754d1f3955259ac33a2dd8eac3071829d3edf5c42c8037dd3fb",
-  "transcript_chars": 44542,
+  "transcript_sha256": "9ec74755bb34a0b6a9212bcc8031b17d0b0a61178b249170f217bdc9fd1e4b50",
+  "transcript_chars": 98773,
   "analysis": null
 }
