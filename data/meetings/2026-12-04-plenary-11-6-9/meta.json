@@ -1,0 +1,119 @@
+{
+  "slug": "2026-12-04-plenary-11-6-9",
+  "code": "院會-11-6-9",
+  "date": "2026-12-04",
+  "kind": "院會",
+  "title": "第11屆第6會期第9次會議",
+  "committees": [],
+  "name": "第11屆第6會期第9次會議（事由：對行政院院長施政報告繼續質詢。）",
+  "ivods": [
+    {
+      "id": 17873,
+      "kind": "Full",
+      "speaker": "完整會議",
+      "url": "https://ivod.ly.gov.tw/Play/Full/1M/17873",
+      "start": "2026-12-04T08:35:17+08:00",
+      "end": "2026-12-04T12:35:00+08:00"
+    },
+    {
+      "id": 172334,
+      "kind": "Clip",
+      "speaker": "許忠信",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172334",
+      "start": "2026-12-04T09:02:57+08:00",
+      "end": "2026-12-04T09:18:38+08:00"
+    },
+    {
+      "id": 172335,
+      "kind": "Clip",
+      "speaker": "郭國文",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172335",
+      "start": "2026-12-04T09:19:06+08:00",
+      "end": "2026-12-04T09:35:14+08:00"
+    },
+    {
+      "id": 172336,
+      "kind": "Clip",
+      "speaker": "郭昱晴",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172336",
+      "start": "2026-12-04T09:35:37+08:00",
+      "end": "2026-12-04T09:51:29+08:00"
+    },
+    {
+      "id": 172337,
+      "kind": "Clip",
+      "speaker": "陳冠廷",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172337",
+      "start": "2026-12-04T10:12:23+08:00",
+      "end": "2026-12-04T10:28:05+08:00"
+    },
+    {
+      "id": 172338,
+      "kind": "Clip",
+      "speaker": "林楚茵",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172338",
+      "start": "2026-12-04T10:28:36+08:00",
+      "end": "2026-12-04T10:44:18+08:00"
+    },
+    {
+      "id": 172339,
+      "kind": "Clip",
+      "speaker": "賴惠員",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172339",
+      "start": "2026-12-04T10:44:34+08:00",
+      "end": "2026-12-04T11:00:20+08:00"
+    },
+    {
+      "id": 172340,
+      "kind": "Clip",
+      "speaker": "羅明才",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172340",
+      "start": "2026-12-04T11:00:34+08:00",
+      "end": "2026-12-04T11:16:20+08:00"
+    },
+    {
+      "id": 172341,
+      "kind": "Clip",
+      "speaker": "涂權吉",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172341",
+      "start": "2026-12-04T11:16:42+08:00",
+      "end": "2026-12-04T11:32:12+08:00"
+    },
+    {
+      "id": 172342,
+      "kind": "Clip",
+      "speaker": "邱鎮軍",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172342",
+      "start": "2026-12-04T11:32:50+08:00",
+      "end": "2026-12-04T11:48:25+08:00"
+    },
+    {
+      "id": 172343,
+      "kind": "Clip",
+      "speaker": "丁學忠",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172343",
+      "start": "2026-12-04T11:48:53+08:00",
+      "end": "2026-12-04T12:06:15+08:00"
+    },
+    {
+      "id": 172344,
+      "kind": "Clip",
+      "speaker": "謝衣鳯",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172344",
+      "start": "2026-12-04T12:17:26+08:00",
+      "end": "2026-12-04T12:33:19+08:00"
+    }
+  ],
+  "ppg_url": "https://ppg.ly.gov.tw/ppg/sittings/2026120279/details?meetingDate=115/12/04",
+  "reason": "對行政院院長施政報告繼續質詢。",
+  "agenda": [],
+  "third_reading": [],
+  "checked_at": "2026-12-04T12:46:30+08:00",
+  "source": "ai_clips",
+  "source_rank": 1,
+  "source_label": "AI 語音辨識逐字稿（委員發言片段，未經人工校對）",
+  "source_extra": {},
+  "transcript_sha256": "df950f930da27f706972a1bd9e73e6b233be188b8e27312a8938d4b8fcfad87e",
+  "transcript_chars": 49627,
+  "analysis": null
+}
