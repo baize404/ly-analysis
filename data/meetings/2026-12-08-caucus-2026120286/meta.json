@@ -1,0 +1,33 @@
+{
+  "slug": "2026-12-08-caucus-2026120286",
+  "code": "黨團協商-2026120286",
+  "date": "2026-12-08",
+  "kind": "黨團協商",
+  "title": "立法院朝野黨團協商",
+  "committees": [
+    "司法及法制委員會"
+  ],
+  "name": "立法院朝野黨團協商（事由：本院台灣民眾黨黨團擬具「法院組織法第九十條條文修正草案」，請審議案。）",
+  "ivods": [
+    {
+      "id": 17884,
+      "kind": "Full",
+      "speaker": "完整會議",
+      "url": "https://ivod.ly.gov.tw/Play/Full/1M/17884",
+      "start": "2026-12-08T15:22:53+08:00",
+      "end": "2026-12-08T16:47:00+08:00"
+    }
+  ],
+  "ppg_url": "https://ppg.ly.gov.tw/ppg/sittings/2026120286/details?meetingDate=115/12/08",
+  "reason": "本院台灣民眾黨黨團擬具「法院組織法第九十條條文修正草案」，請審議案。　",
+  "agenda": [],
+  "third_reading": [],
+  "checked_at": "2026-12-08T22:52:28+08:00",
+  "source": "ai_full",
+  "source_rank": 2,
+  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
+  "source_extra": {},
+  "transcript_sha256": "049c2e5c14c2844a18cd12aa9ca1d1e0ced7ac0ee07ac82b8256ca729863f2b9",
+  "transcript_chars": 19120,
+  "analysis": null
+}

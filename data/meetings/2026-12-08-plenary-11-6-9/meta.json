@@ -13,16 +13,123 @@
       "speaker": "完整會議",
       "url": "https://ivod.ly.gov.tw/Play/Full/1M/17879",
       "start": "2026-12-08T08:29:59+08:00",
-      "end": "2026-12-08T08:29:59+08:00"
+      "end": "2026-12-08T15:51:00+08:00"
+    },
+    {
+      "id": 172392,
+      "kind": "Clip",
+      "speaker": "陳培瑜",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172392",
+      "start": "2026-12-08T09:01:17+08:00",
+      "end": "2026-12-08T09:17:40+08:00"
+    },
+    {
+      "id": 172393,
+      "kind": "Clip",
+      "speaker": "羅智強",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172393",
+      "start": "2026-12-08T09:17:46+08:00",
+      "end": "2026-12-08T09:48:28+08:00"
+    },
+    {
+      "id": 172394,
+      "kind": "Clip",
+      "speaker": "葉元之",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172394",
+      "start": "2026-12-08T09:48:45+08:00",
+      "end": "2026-12-08T10:04:18+08:00"
+    },
+    {
+      "id": 172395,
+      "kind": "Clip",
+      "speaker": "鄭天財Sra Kacaw",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172395",
+      "start": "2026-12-08T10:04:44+08:00",
+      "end": "2026-12-08T10:20:16+08:00"
+    },
+    {
+      "id": 172396,
+      "kind": "Clip",
+      "speaker": "劉書彬",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172396",
+      "start": "2026-12-08T10:20:27+08:00",
+      "end": "2026-12-08T10:36:44+08:00"
+    },
+    {
+      "id": 172397,
+      "kind": "Clip",
+      "speaker": "翁曉玲",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172397",
+      "start": "2026-12-08T10:47:43+08:00",
+      "end": "2026-12-08T11:03:45+08:00"
+    },
+    {
+      "id": 172398,
+      "kind": "Clip",
+      "speaker": "張雅琳",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172398",
+      "start": "2026-12-08T11:04:03+08:00",
+      "end": "2026-12-08T11:19:48+08:00"
+    },
+    {
+      "id": 172399,
+      "kind": "Clip",
+      "speaker": "陳秀寳",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172399",
+      "start": "2026-12-08T11:20:23+08:00",
+      "end": "2026-12-08T11:35:54+08:00"
+    },
+    {
+      "id": 172400,
+      "kind": "Clip",
+      "speaker": "蔡春綢",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172400",
+      "start": "2026-12-08T11:36:29+08:00",
+      "end": "2026-12-08T12:07:29+08:00"
+    },
+    {
+      "id": 172403,
+      "kind": "Clip",
+      "speaker": "許忠信",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172403",
+      "start": "2026-12-08T14:31:14+08:00",
+      "end": "2026-12-08T14:46:55+08:00"
+    },
+    {
+      "id": 172404,
+      "kind": "Clip",
+      "speaker": "陳俊宇",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172404",
+      "start": "2026-12-08T14:47:14+08:00",
+      "end": "2026-12-08T15:02:47+08:00"
+    },
+    {
+      "id": 172405,
+      "kind": "Clip",
+      "speaker": "顏寬恒",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172405",
+      "start": "2026-12-08T15:03:02+08:00",
+      "end": "2026-12-08T15:34:12+08:00"
+    },
+    {
+      "id": 172406,
+      "kind": "Clip",
+      "speaker": "羅廷瑋",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172406",
+      "start": "2026-12-08T15:34:28+08:00",
+      "end": "2026-12-08T15:50:45+08:00"
     }
   ],
   "ppg_url": "https://ppg.ly.gov.tw/ppg/sittings/2026120279/details?meetingDate=115/12/08",
   "reason": "對行政院院長施政報告繼續質詢。",
   "agenda": [],
   "third_reading": [],
-  "checked_at": "2026-12-08T11:02:02+08:00",
-  "source": "none",
-  "source_rank": 0,
-  "source_label": "尚無逐字稿",
-  "analysis": null
+  "checked_at": "2026-12-08T22:52:36+08:00",
+  "source": "ai_full",
+  "source_rank": 2,
+  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
+  "analysis": null,
+  "source_extra": {},
+  "transcript_sha256": "dfa211636e8eb04757e0b5cd1230b6e477af9f67f727ea8ef9bfcec4896eaba2",
+  "transcript_chars": 82036
 }
