@@ -1,0 +1,127 @@
+{
+  "slug": "2026-12-11-plenary-11-6-10",
+  "code": "院會-11-6-10",
+  "date": "2026-12-11",
+  "kind": "院會",
+  "title": "第11屆第6會期第10次會議",
+  "committees": [],
+  "name": "第11屆第6會期第10次會議（事由：一、對行政院院長施政報告繼續質詢。二、12月11日上午9時至10時為國是論壇時間。三、12月15日下午2時15分至2時30分為處理臨時提案時間。）",
+  "ivods": [
+    {
+      "id": 17896,
+      "kind": "Full",
+      "speaker": "完整會議",
+      "url": "https://ivod.ly.gov.tw/Play/Full/1M/17896",
+      "start": "2026-12-11T08:29:58+08:00",
+      "end": "2026-12-11T12:19:00+08:00"
+    },
+    {
+      "id": 172495,
+      "kind": "Clip",
+      "speaker": "洪孟楷",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172495",
+      "start": "2026-12-11T09:00:30+08:00",
+      "end": "2026-12-11T09:03:51+08:00"
+    },
+    {
+      "id": 172484,
+      "kind": "Clip",
+      "speaker": "洪孟楷",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172484",
+      "start": "2026-12-11T09:00:56+08:00",
+      "end": "2026-12-11T09:03:55+08:00"
+    },
+    {
+      "id": 172485,
+      "kind": "Clip",
+      "speaker": "張智倫",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172485",
+      "start": "2026-12-11T09:04:00+08:00",
+      "end": "2026-12-11T09:07:19+08:00"
+    },
+    {
+      "id": 172486,
+      "kind": "Clip",
+      "speaker": "林沛祥",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172486",
+      "start": "2026-12-11T09:07:24+08:00",
+      "end": "2026-12-11T09:10:30+08:00"
+    },
+    {
+      "id": 172487,
+      "kind": "Clip",
+      "speaker": "林倩綺",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172487",
+      "start": "2026-12-11T09:10:35+08:00",
+      "end": "2026-12-11T09:13:53+08:00"
+    },
+    {
+      "id": 172488,
+      "kind": "Clip",
+      "speaker": "邱議瑩",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172488",
+      "start": "2026-12-11T10:21:03+08:00",
+      "end": "2026-12-11T10:36:50+08:00"
+    },
+    {
+      "id": 172489,
+      "kind": "Clip",
+      "speaker": "邱志偉",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172489",
+      "start": "2026-12-11T10:37:19+08:00",
+      "end": "2026-12-11T10:52:44+08:00"
+    },
+    {
+      "id": 172490,
+      "kind": "Clip",
+      "speaker": "葉元之",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172490",
+      "start": "2026-12-11T10:53:09+08:00",
+      "end": "2026-12-11T11:08:42+08:00"
+    },
+    {
+      "id": 172491,
+      "kind": "Clip",
+      "speaker": "吳琪銘",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172491",
+      "start": "2026-12-11T11:09:22+08:00",
+      "end": "2026-12-11T11:24:59+08:00"
+    },
+    {
+      "id": 172492,
+      "kind": "Clip",
+      "speaker": "邱若華",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172492",
+      "start": "2026-12-11T11:25:24+08:00",
+      "end": "2026-12-11T11:46:24+08:00"
+    },
+    {
+      "id": 172493,
+      "kind": "Clip",
+      "speaker": "涂權吉",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172493",
+      "start": "2026-12-11T11:46:48+08:00",
+      "end": "2026-12-11T12:02:32+08:00"
+    },
+    {
+      "id": 172494,
+      "kind": "Clip",
+      "speaker": "羅明才",
+      "url": "https://ivod.ly.gov.tw/Play/Clip/1M/172494",
+      "start": "2026-12-11T12:02:59+08:00",
+      "end": "2026-12-11T12:18:27+08:00"
+    }
+  ],
+  "ppg_url": "https://ppg.ly.gov.tw/ppg/sittings/2026120921/details?meetingDate=115/12/11",
+  "reason": "一、對行政院院長施政報告繼續質詢。二、12月11日上午9時至10時為國是論壇時間。三、12月15日下午2時15分至2時30分為處理臨時提案時間。",
+  "agenda": [],
+  "third_reading": [],
+  "checked_at": "2026-12-11T14:40:31+08:00",
+  "source": "ai_full",
+  "source_rank": 2,
+  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
+  "source_extra": {},
+  "transcript_sha256": "593d16ff6bd1b13396b531e32adbc627d6753046c9de5c72a77aeb9a76edeb92",
+  "transcript_chars": 51666,
+  "analysis": null
+}
