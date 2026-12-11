@@ -186,12 +186,16 @@
       "法律編號": []
     }
   ],
-  "checked_at": "2026-12-04T12:46:15+08:00",
-  "source": "ai_full",
-  "source_rank": 2,
-  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
-  "source_extra": {},
-  "transcript_sha256": "9ec74755bb34a0b6a9212bcc8031b17d0b0a61178b249170f217bdc9fd1e4b50",
-  "transcript_chars": 98773,
+  "checked_at": "2026-12-12T04:04:42+08:00",
+  "source": "gazette",
+  "source_rank": 3,
+  "source_label": "立法院公報發言紀錄（官方逐字紀錄）",
+  "source_extra": {
+    "gazette_ids": [
+      "1159101"
+    ]
+  },
+  "transcript_sha256": "e9d5b4050224ea7a00b8b6f54766802fd2d3858b5eb88a93560d974e2dac6c7a",
+  "transcript_chars": 102278,
   "analysis": null
 }
