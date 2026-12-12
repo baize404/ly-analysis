@@ -1,7 +1,8 @@
 {
-  "at": "2026-12-12T14:37:09+08:00",
+  "at": "2026-12-13T02:53:48+08:00",
   "errors": [],
   "notes": [
+    "法條更新有 122 項問題：整批下載失敗（https://law.moj.gov.tw/api/ch/law/json）：<urlopen error [Errno 101] Network is unreachable>；整批下載失敗（https://law.moj.gov.tw/api/ch/order/json）：<urlopen error [Errno 101] Network is unreachable>；整批資料中找不到「中華民國憲法」；中華民國憲法第 37 條 單條抓取失敗：<urlopen error [Errno 101] Network is unreachable>；中華民國憲法第 37 條 本次未取得，沿用上次的快取；中華民國憲法第 53 條 單條抓取失敗：<urlopen error [Errno 101] Network is unreachable>；中華民國憲法第 53 條 本次未取得，沿用上次的快取；中華民國憲法第 57 條 單條抓取失敗：<urlopen error [Errno 101] Network is unreachable>",
     "沒有設定 AI 服務的金鑰，本次只更新資料與網站，沒有產生分析。到 repo 的 Settings → Secrets and variables → Actions 新增以下其中一個即可：GEMINI_API_KEY（Google Gemini 免費額度）、CLAUDE_CODE_OAUTH_TOKEN（Claude Pro／Max 訂閱）、ANTHROPIC_API_KEY（Anthropic API，按用量付費）。步驟見 README。"
   ]
 }
