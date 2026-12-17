@@ -20,12 +20,14 @@
   "reason": "研商「中華民國115年度中央政府總預算案附屬單位預算及綜計表－營業及非營業部分」案。",
   "agenda": [],
   "third_reading": [],
-  "checked_at": "2026-12-17T18:30:03+08:00",
-  "source": "ai_full",
-  "source_rank": 2,
-  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
-  "source_extra": {},
-  "transcript_sha256": "e6c44c4c6c6127e311338680f93b9b17e09d2fe0fce3b62744c590c8adcac580",
-  "transcript_chars": 24955,
+  "checked_at": "2026-12-18T02:29:38+08:00",
+  "source": "gazette",
+  "source_rank": 3,
+  "source_label": "立法院公報發言紀錄（官方逐字紀錄）",
+  "source_extra": {
+    "gazette_ids": []
+  },
+  "transcript_sha256": "7baaa4fc5a44352496290c3ad6ed84eedae4cd4009499fa932d7b4c6c05b71ab",
+  "transcript_chars": 23642,
   "analysis": null
 }
