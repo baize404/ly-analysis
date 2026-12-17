@@ -1,0 +1,31 @@
+{
+  "slug": "2026-12-17-caucus-2026121465",
+  "code": "黨團協商-2026121465",
+  "date": "2026-12-17",
+  "kind": "黨團協商",
+  "title": "立法院朝野黨團協商",
+  "committees": [],
+  "name": "立法院黨團協商（事由：研商「中華民國115年度中央政府總預算案附屬單位預算及綜計表－營業及非營業部分」案。）",
+  "ivods": [
+    {
+      "id": 17915,
+      "kind": "Full",
+      "speaker": "完整會議",
+      "url": "https://ivod.ly.gov.tw/Play/Full/1M/17915",
+      "start": "2026-12-17T13:15:15+08:00",
+      "end": "2026-12-17T15:14:00+08:00"
+    }
+  ],
+  "ppg_url": "https://ppg.ly.gov.tw/ppg/sittings/2026121465/details?meetingDate=115/12/17",
+  "reason": "研商「中華民國115年度中央政府總預算案附屬單位預算及綜計表－營業及非營業部分」案。",
+  "agenda": [],
+  "third_reading": [],
+  "checked_at": "2026-12-17T18:30:03+08:00",
+  "source": "ai_full",
+  "source_rank": 2,
+  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
+  "source_extra": {},
+  "transcript_sha256": "e6c44c4c6c6127e311338680f93b9b17e09d2fe0fce3b62744c590c8adcac580",
+  "transcript_chars": 24955,
+  "analysis": null
+}
