@@ -20,12 +20,14 @@
   "reason": "議案協商",
   "agenda": [],
   "third_reading": [],
-  "checked_at": "2026-12-18T18:00:48+08:00",
-  "source": "ai_full",
-  "source_rank": 2,
-  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
-  "source_extra": {},
-  "transcript_sha256": "5ba5a17e0be80edc06a854a991e988a104e1e96b52332a233d477ec7d2a30e47",
-  "transcript_chars": 1976,
+  "checked_at": "2026-12-19T02:11:31+08:00",
+  "source": "gazette",
+  "source_rank": 3,
+  "source_label": "立法院公報發言紀錄（官方逐字紀錄）",
+  "source_extra": {
+    "gazette_ids": []
+  },
+  "transcript_sha256": "1b1d491ec5501d56b4042e1d9883ddaa945d32537a7ece8c0a6c0a1839313a57",
+  "transcript_chars": 2162,
   "analysis": null
 }
