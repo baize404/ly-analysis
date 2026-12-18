@@ -1,0 +1,31 @@
+{
+  "slug": "2026-12-18-caucus-2026121804",
+  "code": "黨團協商-2026121804",
+  "date": "2026-12-18",
+  "kind": "黨團協商",
+  "title": "立法院朝野黨團協商",
+  "committees": [],
+  "name": "立法院黨團協商（事由：議案協商）",
+  "ivods": [
+    {
+      "id": 17920,
+      "kind": "Full",
+      "speaker": "完整會議",
+      "url": "https://ivod.ly.gov.tw/Play/Full/1M/17920",
+      "start": "2026-12-18T11:45:00+08:00",
+      "end": "2026-12-18T11:51:00+08:00"
+    }
+  ],
+  "ppg_url": "https://ppg.ly.gov.tw/ppg/sittings/2026121804/details?meetingDate=115/12/18",
+  "reason": "議案協商",
+  "agenda": [],
+  "third_reading": [],
+  "checked_at": "2026-12-18T18:00:48+08:00",
+  "source": "ai_full",
+  "source_rank": 2,
+  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
+  "source_extra": {},
+  "transcript_sha256": "5ba5a17e0be80edc06a854a991e988a104e1e96b52332a233d477ec7d2a30e47",
+  "transcript_chars": 1976,
+  "analysis": null
+}
