@@ -20,14 +20,14 @@
   "reason": "議案協商",
   "agenda": [],
   "third_reading": [],
-  "checked_at": "2026-12-19T02:11:31+08:00",
+  "checked_at": "2026-12-19T17:37:34+08:00",
   "source": "gazette",
   "source_rank": 3,
   "source_label": "立法院公報發言紀錄（官方逐字紀錄）",
   "source_extra": {
     "gazette_ids": []
   },
-  "transcript_sha256": "1b1d491ec5501d56b4042e1d9883ddaa945d32537a7ece8c0a6c0a1839313a57",
-  "transcript_chars": 2162,
+  "transcript_sha256": "a29379a1101c21a24d492ed08ddac15c1d41fb7ddef6476433e8cd75e70f0125",
+  "transcript_chars": 2242,
   "analysis": null
 }
