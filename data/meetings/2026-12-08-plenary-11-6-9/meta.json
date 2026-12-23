@@ -124,12 +124,16 @@
   "reason": "對行政院院長施政報告繼續質詢。",
   "agenda": [],
   "third_reading": [],
-  "checked_at": "2026-12-11T14:40:23+08:00",
-  "source": "ai_full",
-  "source_rank": 2,
-  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
+  "checked_at": "2026-12-23T18:51:15+08:00",
+  "source": "gazette",
+  "source_rank": 3,
+  "source_label": "立法院公報發言紀錄（官方逐字紀錄）",
   "analysis": null,
-  "source_extra": {},
-  "transcript_sha256": "dfa211636e8eb04757e0b5cd1230b6e477af9f67f727ea8ef9bfcec4896eaba2",
-  "transcript_chars": 82036
+  "source_extra": {
+    "gazette_ids": [
+      "1159301"
+    ]
+  },
+  "transcript_sha256": "e36e26d9a4f8a0c46a2dd123372751219e90c62aea2981b448e7a7fc10bad7a4",
+  "transcript_chars": 88815
 }
