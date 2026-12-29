@@ -22,12 +22,16 @@
   "reason": "本院台灣民眾黨黨團擬具「法院組織法第九十條條文修正草案」，請審議案。　",
   "agenda": [],
   "third_reading": [],
-  "checked_at": "2026-12-11T14:40:12+08:00",
-  "source": "ai_full",
-  "source_rank": 2,
-  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
-  "source_extra": {},
-  "transcript_sha256": "049c2e5c14c2844a18cd12aa9ca1d1e0ced7ac0ee07ac82b8256ca729863f2b9",
-  "transcript_chars": 19120,
+  "checked_at": "2026-12-29T19:36:23+08:00",
+  "source": "gazette",
+  "source_rank": 3,
+  "source_label": "立法院公報發言紀錄（官方逐字紀錄）",
+  "source_extra": {
+    "gazette_ids": [
+      "1159503"
+    ]
+  },
+  "transcript_sha256": "952ca7809cdd7f7d968fe8c7c90c4774378942ad152f6a7a5d27fbb6d0a1d7a7",
+  "transcript_chars": 14823,
   "analysis": null
 }
