@@ -116,12 +116,16 @@
   "reason": "一、對行政院院長施政報告繼續質詢。二、12月11日上午9時至10時為國是論壇時間。三、12月15日下午2時15分至2時30分為處理臨時提案時間。",
   "agenda": [],
   "third_reading": [],
-  "checked_at": "2026-12-18T18:00:36+08:00",
-  "source": "ai_full",
-  "source_rank": 2,
-  "source_label": "AI 語音辨識逐字稿（完整會議影片，未經人工校對）",
-  "source_extra": {},
-  "transcript_sha256": "0f19105b178c75fe15663c3e5b16e36b8c7f557005c087aa6bece9682c8d0eec",
-  "transcript_chars": 82746,
+  "checked_at": "2026-12-30T04:50:38+08:00",
+  "source": "gazette",
+  "source_rank": 3,
+  "source_label": "立法院公報發言紀錄（官方逐字紀錄）",
+  "source_extra": {
+    "gazette_ids": [
+      "1159501"
+    ]
+  },
+  "transcript_sha256": "c3070256e66a2c1f8cb0cfc37136d95b7de4e3779e64ae773fb9786a44f8fe4c",
+  "transcript_chars": 95050,
   "analysis": null
 }
